@@ -26,7 +26,7 @@ int main() {
     while (flag == 1) {
         flag = 0;
         for (i = 0; i < k; i++) {
-            if (A[N - 1 - i][i] < A[N - 2 - i][i + 1]) {
+            if (A[N - 1 - i][i] > A[N - 2 - i][i + 1]) {
                 temp = A[N - 1 - i][i];
                 A[N - 1 - i][i] = A[N - 2 - i][i + 1];
                 A[N - 2 - i][i + 1] = temp;
